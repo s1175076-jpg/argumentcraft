@@ -102,6 +102,4 @@ ArgumentCraft is an AI-in-Education prototype for argument practice. It combines
 - Support local models (e.g., Ollama/OpenAI-compatible) for cost/privacy.
 - Add citation checks, fact-check prompts, AI-use disclosure, and reflection logs.
 
-## Generative AI Declaration (Course Submission)
 
-If you submit this prototype/code/documentation for INT7115 assessment, clearly state how generative AI was used (e.g., UI drafts, code scaffolding, prompt design, text editing), and keep your own critical revisions, design decisions, and evaluation evidence.
